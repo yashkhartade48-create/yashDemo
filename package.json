@@ -1,0 +1,19 @@
+{
+  "name": "web-3d-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^7.54.0",
+    "@babylonjs/gui": "^7.54.0",
+    "@babylonjs/loaders": "^7.54.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

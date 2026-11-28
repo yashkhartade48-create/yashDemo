@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Web Game - Babylon.js</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #0b0f19;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    #renderCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      outline: none;
+    }
+    #ui-overlay {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      color: #ffffff;
+      pointer-events: none;
+      font-size: 14px;
+      line-height: 1.5;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+      z-index: 10;
+    }
+    .hud-title {
+      font-size: 18px;
+      font-weight: bold;
+      color: #38bdf8;
+      margin-bottom: 4px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 6px;
+      padding: 6px 12px;
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body>
+  <div id="ui-overlay">
+    <div class="badge">
+      <div class="hud-title">Babylon.js 3D Engine Ready</div>
+      <div>Score: <span id="score-display">0</span> | Health: <span id="health-display">100</span></div>
+      <div style="font-size: 12px; color: #94a3b8; margin-top: 4px;">Controls: [W, A, S, D] or Arrow Keys to Move | [R] to Restart</div>
+    </div>
+  </div>
+
+  <canvas id="renderCanvas"></canvas>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,19 +1,19 @@
 {
-  "name": "web-3d-game",
+  "name": "loop-60",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsc && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
-    "@babylonjs/core": "^7.54.0",
-    "@babylonjs/gui": "^7.54.0",
-    "@babylonjs/loaders": "^7.54.0"
+    "phaser": "^4.2.1"
   },
   "devDependencies": {
-    "vite": "^6.2.0"
+    "playwright": "^1.65.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
   }
 }

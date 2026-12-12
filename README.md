@@ -121,6 +121,37 @@ npm run build
 - **Play Mode:** `WASD` or `Arrow Keys` / `Space` to move and jump (mobile/touch par on-screen `Left`, `Right`, `Jump` buttons); **Left-click canvas** to draw a 3-tile platform for `4 ink` (fades after `5s`); `P` or `Esc` to pause; `Sound: On/Off` for soft WebAudio SFX; `Guide` for 3-step skippable tutorial; `[Back to Build]` restores your built world.
 - **UI & Polish:** `< 200ms` (`160ms`) smooth page-turn transitions, responsive `16:9` canvas scaling, aur end me **Journal Result Entry** (world name, ink left, surviving creatures, score).
 
+---
+
+## 6b. Step-by-Step How to Play Guide (With Screenshots)
+
+### Step 1: Notebook Cover Page (`Open Blank Sheet` ya `Sample World`)
+![INKWELL Title Screen](screenshots/01_title.png)
+- Game open hote hi aapko **Field Notebook** cover dikhega.
+- Quick demo ke liye **`Sample World`** dabayein, khud draw karne ke liye **`Open Blank Sheet`**, ya rules samajhne ke liye **`Field Guide (3 Steps)`** kholein.
+
+### Step 2: World Sketch Karein (100 Drops of Ink)
+![Build Mode - Sample World](screenshots/02_build_sample.png)
+- Left toolbar se **Land** (`Soil`, `Rock`, `Water`), **Sky** (`Sun`, `Rain cloud`), aur **Life** (`Plant`, `Grazer`, `Hunter`) select karke `32 x 18` grid par click ya drag karein.
+- Hover karne par ghost preview + exact ink cost dikhta hai; Right-click se erase karke full ink refund milta hai.
+- **Important:** `Breathe Life` dabane ke liye kam se kam **1 Soil/Rock tile** aur **3 Plants** zaroori hain, aur plants ko grow karne ke liye **Sun + Water (4 tiles ke andar) ya Rain cloud** chahiye.
+
+### Step 3: Laws & Rule Card Set Karein (Optional Strategy)
+![Laws and Rule Card](screenshots/03_rule_card.png)
+- **Laws** (`8 ink` each): `Low gravity`, `Bouncy ground`, ya `Slippery ground` toggle karein.
+- **Rule Card** (`12 ink`): Ek `"WHEN ___ THEN ___"` rule activate karein (jaise `every 15s` -> `rain for 5s` ya `flip gravity for 5s`). Har trigger par paper ke corner par margin note dikhta hai.
+
+### Step 4: `Breathe Life` — 3 Seeds Collect Karein & Emergency Platforms Banayein
+![Play Mode & Emergency Platform](screenshots/04_play_mode.png)
+- `WASD` / `Arrow Keys` / `Space` se explore karein aur **90 seconds** ke andar **3 seeds** gather karein.
+- Jo ink aapne bachaayi thi, usse play mode me **paper par click karke 4 ink me 3-tile temporary platform** draw kar sakte hain (jo `5s` baad fade ho jata hai).
+- Grazers (`~`, `!`, `*`, `x`) plants khate hain aur 20s me starve hote hain; Hunters aapka ya grazers ka picha karte hain (`-10s` on contact). Paper ke bahar girne par `-5s` penalty lagti hai.
+
+### Step 5: Door Cross Karein & Journal Entry Dekhein
+![Journal Result Page](screenshots/05_journal_result.png)
+- Jaise hi `3/3` seeds collect honge, right side ka **Door** khul jayega (`DOOR OPEN`).
+- Door cross karte hi aapka **Expedition Journal Entry** khulega — jahan world name, time left, unspent ink, surviving creatures, aur final score (`timeLeft * 100 + inkLeft * 25 + surviving * 40`) log hota hai. **`Back to Build`** dabakar aap apna built world wapas edit kar sakte hain!
+
 ### Ecosystem Rules
 - **Plants:** Tabhi grow karte hain jab **Sun** ho aur plant **Water ke 4 tiles ke andar** ya **Rain cloud** (ya rain rule) ke niche ho. Grown plant har **12s** me 1 seed drop karta hai.
 - **Grazers:** Plants ko dhundh kar khate hain; 20s bina khane ke starve hokar mar jaate hain (markings: `~` wander, `!` seek, `*` eat, `x` starve, `z` frozen).
